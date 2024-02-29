@@ -5,3 +5,11 @@
 
 https://github.com/pokelina/Mediterannean-SOS/assets/132908501/7be890d2-4233-443f-a4ff-eb8e7154f74f
 
+Και τώρα πια ήμαστε έτοιμοι!!!
+Ο TP bot στη μακέτα μας, το χελωνάκι, η ξαπλώστρα παραλίας... όμως για περιμένετε.... Ο ΤP bot περπατάει μόνο σε μαύρη γραμμή...
+
+
+![Uploading 429898423_399353066124322_5992487508437011823_n (1).jpg…]()
+
+https://github.com/pokelina/Mediterannean-SOS/assets/132908501/443818ff-e0f8-46e3-94ee-004e8bf5cc7e
+
