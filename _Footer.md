@@ -1,1 +1,1 @@
-![386890218_3782858028604378_1893320496436088741_n](https://github.com/pokelina/Mediterannean-SOS/assets/132908501/fd30cffc-3db7-434a-b2ec-bc829efdda6f)
+![Στιγμιότυπο οθόνης 2024-02-19 141825](https://github.com/pokelina/Mediterannean-SOS/assets/132908501/5b0119d5-b054-49ef-93ff-ff09e5f3ab7c)
